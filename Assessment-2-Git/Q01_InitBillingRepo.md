@@ -2,4 +2,4 @@
 
 ```bash
 git init -b main
-git status
+git status 
